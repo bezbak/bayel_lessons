@@ -1,0 +1,19 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+header{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.5);
+    gap: 20px;
+    position: fixed;
+    width: 100%;
+    padding: 20px;
+    /* padding: 20px 10px ; падинг 20 это сверху и сниху 10 справа и слева*/
+    /* padding: 20px 10px 15px 5px; падинг со всех сторон свой */
+}
+main{
+    height: 120vh;
+}
